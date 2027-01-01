@@ -76,6 +76,9 @@ An Extent Report is saved at `Report/ExtentReport.html`. Download it and open it
 5. Check the device and app settings in `base.java`.
 6. Right-click `testng.xml` and choose **Run As > TestNG Suite**.
 
+## Apk of TahsinShopApp
+https://github.com/TasminJannatTahsin/TahsinShopApp-Appium-Automation/releases/tag/v1.0
+
 ## Author
 
 Tasmin Jannat Tahsin
