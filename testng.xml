@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TahsinShopApp Suite">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Shop App Tests">
+        <classes>
+            <class name="Test.FeatureTest"/>
+            <class name="Test.EndToEndTest"/>
+        </classes>
+    </test>
+
+</suite>;
